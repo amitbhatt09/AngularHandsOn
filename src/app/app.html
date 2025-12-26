@@ -5,7 +5,7 @@
         <button class="btn bg-yellow" (click)="handleChange('reset')">Reset</button>
         <button class="btn bg-green" (click)="handleChange('plus')">Increment</button>
 </div> -->
-<h1>If else statement</h1>
+<!-- <h1>If else statement</h1>
 <button (click)="show()">show</button>
 <button (click)="hide()">hide</button>
 <button (click)="toggle()">Toggle</button>
@@ -19,5 +19,9 @@
     <div style ="width: 200px;height:200px;background-color: gold;"></div>
 }@else {
     <div style ="width: 200px;height:200px;background-color: red;"></div>
-}
-
+} -->
+<h1>{{x}}</h1>
+<h1>{{count()}}</h1>
+<button (click)="count.set(100)">Increase signal</button>
+<button (click)="x=200">Increase property</button>
+<button (click)="updateValue()">Update Value property</button>

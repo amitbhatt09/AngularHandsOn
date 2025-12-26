@@ -9,7 +9,12 @@ import { LoginComponent } from './login-component/login-component';
   styleUrl: './app.css'
 })
 export class App {
-  count = 0;
+  count = signal(10);
+  x = 20;
+
+  updateValue(){
+    this.x = 39;
+  }
 
   // incre(){
   //   this.count += 1;
@@ -33,16 +38,18 @@ export class App {
   //   }
   // }
 
-  display = true;
-  toggleDiv = false;
-  show(){
-    this.display = true;
-  }
-  hide(){
-    this.display = false;
-  }
-  toggle(){
-    this.display = !this.display;
-    this.toggleDiv = !this.toggleDiv;
-  }
+  // display = true;
+  // toggleDiv = false;
+  // show(){
+  //   this.display = true;
+  // }
+  // hide(){
+  //   this.display = false;
+  // }
+  // toggle(){
+  //   this.display = !this.display;
+  //   this.toggleDiv = !this.toggleDiv;
+  // }
+
+ 
 }
